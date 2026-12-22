@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI Chat Demo</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+        .container {
+            text-align: center;
+            max-width: 600px;
+            padding: 20px;
+        }
+        h1 { margin-bottom: 10px; }
+        p { color: #666; line-height: 1.6; }
+        
+        /* The container id for the widget. 
+           It will be styled by the widget JS, but we can place it if we want custom positioning 
+           (though the widget uses fixed positioning by default). 
+        */
+        #ai-chat-root {
+            /* If we wanted to override fixed positioning, we could do it here
+               but the widget forces fixed bottom-right. */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Nova AI Widget Host</h1>
+        <p>This page simulates an existing website where the chat widget is embedded.</p>
+        <p>The widget should appear in the bottom right corner.</p>
+        <p><i>Refresh the page to test persistence.</i></p>
+    </div>
+
+    <!-- Widget Container (Optional, widget creates it if missing, but good practice to have) -->
+    <div id="ai-chat-root"></div>
+
+    <!-- Load the Widget -->
+    <script src="chat-widget.js"></script>
+
+</body>
+</html>
